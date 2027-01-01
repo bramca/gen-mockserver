@@ -3,11 +3,11 @@ module github.com/bramca/gen-mockserver
 go 1.26.0
 
 require (
-	github.com/brianvoe/gofakeit/v7 v7.18.11
+	github.com/brianvoe/gofakeit/v7 v7.20.6
 	github.com/google/uuid v1.6.0
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/pb33f/go-yaml v0.2.0
-	github.com/pb33f/libopenapi v0.44.0
+	github.com/pb33f/libopenapi v0.46.0
 	github.com/pb33f/ordered-map/v2 v2.3.2
 	github.com/stretchr/testify v1.12.1
 	github.com/test-go/testify v1.1.4
